@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New client intake form | Rita's Pets SF</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
+<style>*{box-sizing:border-box}body{margin:0;background:#cfe9fa;color:#16344a;font:400 18px/1.5 "Source Sans 3",sans-serif}
+main{max-width:820px;margin:0 auto;padding:24px 16px 56px}.top{text-align:center}.top img{height:150px;width:auto}
+h1,legend,h2{font-family:Montserrat,sans-serif;font-weight:800;color:#0b5580;line-height:1.2}h1{font-size:clamp(28px,6vw,42px);margin:12px 0 10px}.top p{max-width:600px;margin:0 auto 24px}
+fieldset{border:0;margin:0;padding:26px clamp(18px,4vw,34px) 30px;background:#fff;border-radius:20px;display:grid;grid-template-columns:minmax(0,1fr);gap:20px 24px;min-width:0}
+legend{float:left;width:100%;padding:0;font-size:25px}.note{margin:-10px 0 0}
+@media(min-width:680px){fieldset,.sub{grid-template-columns:repeat(2,minmax(0,1fr))}legend,.w{grid-column:1/-1}}
+.sub{display:grid;gap:20px 24px}.f{display:block;min-width:0}.f>span{display:block;font-weight:700;margin-bottom:6px}b{color:#a3241c}
+input:not([type=radio]):not([type=checkbox]),textarea{width:100%;min-height:50px;padding:11px 14px;border:1.5px solid #6d8ea3;border-radius:12px;background:#fff;color:inherit;font:inherit}textarea{min-height:96px;resize:vertical;display:block}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch label{position:relative;cursor:pointer}.ch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.ch i{display:block;font-style:normal;padding:9px 17px;border:1.5px solid #6d8ea3;border-radius:999px}
+.ch input:checked+i{background:#0b5580;border-color:#0b5580;color:#fff}.ch input:focus-visible+i,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #2e9b5b;outline-offset:2px}
+.ok{display:flex;gap:12px;align-items:flex-start;cursor:pointer}.ok input{width:24px;height:24px;margin:2px 0 0;flex:none;accent-color:#0b5580}
+form>fieldset{margin-bottom:18px}small a{white-space:nowrap}[hidden]{display:none!important}.send{text-align:center;padding-top:10px}button{font:700 19px Montserrat,sans-serif;padding:16px 40px;border:0;border-radius:999px;background:#16344a;color:#fff;cursor:pointer}button:disabled{opacity:.6}
+#note{margin:14px 0 0;font-weight:600}#done{background:#fff;border-radius:20px;padding:36px 24px;text-align:center}#done:focus{outline:0}small{font-size:16px}a{color:#0b5580}</style>
+</head>
+<body>
+<main>
+<div class="top"><a href="/"><img src="/images/ritas-pets-sf-logo.webp" width="700" height="590" alt="Rita's Pets SF"></a>
+<div id="intro"><h1>New client intake form</h1>
+<p>Thank you for trusting me with your pet! This takes about 10 minutes. We talk about your home and the daily routine when we meet. Only the fields with a <b>*</b> are a must. Your answers stay on this device until you send them, so you can take a break.</p></div></div>
+<form name="intake" method="POST" action="/" data-netlify="true" netlify-honeypot="website-url">
+<input type="hidden" name="form-name" value="intake"><input type="hidden" name="subject" value="New intake form">
+<p hidden><label>Leave this empty <input name="website-url" tabindex="-1" autocomplete="off"></label></p>
+<fieldset data-keep><legend>You</legend>
+<label class="f"><span>Your name <b aria-hidden="true">*</b></span><input type="text" name="name" required autocomplete="name"></label>
+<label class="f"><span>Second person in the home</span><input type="text" name="Second person in the home"></label>
+<label class="f w"><span>Address, apartment and buzzer name <b aria-hidden="true">*</b></span><input type="text" name="Address" required autocomplete="street-address"></label>
+<label class="f"><span>Phone (text) <b aria-hidden="true">*</b></span><input type="tel" name="phone" required autocomplete="tel"></label>
+<label class="f"><span>Email <b aria-hidden="true">*</b></span><input type="email" name="email" required autocomplete="email"></label>
+<div class="f" role="group" aria-label="Best way to reach you when you travel" ><span>Best way to reach you when you travel</span><div class="ch"><label><input type="checkbox" name="Best way to reach me" value="Text"><i>Text</i></label><label><input type="checkbox" name="Best way to reach me" value="Call"><i>Call</i></label><label><input type="checkbox" name="Best way to reach me" value="Email"><i>Email</i></label><label><input type="checkbox" name="Best way to reach me" value="WhatsApp"><i>WhatsApp</i></label></div></div>
+<label class="f"><span>How did you hear about me?</span><input type="text" name="Heard about Rita from"></label>
+</fieldset>
+<fieldset data-keep><legend>Emergency contact</legend><p class="note w">Somebody nearby who can make decisions for you if I can&#x27;t reach you.</p>
+<label class="f w"><span>Name, phone, and who it is</span><input type="text" name="Emergency contact"></label>
+<div class="f" role="group" aria-label="Has a key to your home?" ><span>Has a key to your home?</span><div class="ch"><label><input type="radio" name="Emergency contact has a key" value="Yes"><i>Yes</i></label><label><input type="radio" name="Emergency contact has a key" value="No"><i>No</i></label></div></div>
+<div class="f" role="group" aria-label="Can decide about vet care for you?" ><span>Can decide about vet care for you?</span><div class="ch"><label><input type="radio" name="Emergency contact can decide about vet care" value="Yes"><i>Yes</i></label><label><input type="radio" name="Emergency contact can decide about vet care" value="No"><i>No</i></label></div></div>
+</fieldset>
+<fieldset ><legend>Your pet</legend><p class="note w">More than one pet? Send this form first. Then you can add the next pet without writing your own details again.</p>
+<label class="f"><span>Pet&#x27;s name <b aria-hidden="true">*</b></span><input type="text" name="Pet" required></label>
+<div class="f" role="group" aria-label="Dog or cat" ><span>Dog or cat <b aria-hidden="true">*</b></span><div class="ch"><label><input type="radio" name="Dog or cat" value="Dog" required><i>Dog</i></label><label><input type="radio" name="Dog or cat" value="Cat" required><i>Cat</i></label><label><input type="radio" name="Dog or cat" value="Other" required><i>Other</i></label></div></div>
+<label class="f"><span>Breed or mix</span><input type="text" name="Breed or mix"></label>
+<label class="f"><span>Age or birthday</span><input type="text" name="Age or birthday"></label>
+<label class="f"><span>Weight</span><input type="text" name="Weight"></label>
+<div class="f" role="group" aria-label="Male or female" ><span>Male or female</span><div class="ch"><label><input type="radio" name="Male or female" value="Male"><i>Male</i></label><label><input type="radio" name="Male or female" value="Female"><i>Female</i></label></div></div>
+<div class="f" role="group" aria-label="Spayed or neutered" ><span>Spayed or neutered</span><div class="ch"><label><input type="radio" name="Spayed or neutered" value="Yes"><i>Yes</i></label><label><input type="radio" name="Spayed or neutered" value="No"><i>No</i></label></div></div>
+<div class="f" role="group" aria-label="Microchip" ><span>Microchip</span><div class="ch"><label><input type="radio" name="Microchip" value="Yes"><i>Yes</i></label><label><input type="radio" name="Microchip" value="No"><i>No</i></label></div></div>
+<label class="f"><span>Microchip company</span><input type="text" name="Microchip company"></label>
+<div class="f" role="group" aria-label="Tags on the collar" ><span>Tags on the collar</span><div class="ch"><label><input type="checkbox" name="Tags on the collar" value="Name and phone"><i>Name and phone</i></label><label><input type="checkbox" name="Tags on the collar" value="City license"><i>City license</i></label><label><input type="checkbox" name="Tags on the collar" value="None"><i>None</i></label></div></div>
+</fieldset>
+<fieldset ><legend>Health</legend>
+<label class="f w"><span>Allergies, and what happens?</span><textarea name="Allergies"></textarea></label>
+<label class="f w"><span>Illnesses, injuries, seizures, heart or breathing problems</span><textarea name="Illnesses and injuries"></textarea></label>
+<label class="f"><span>Rabies shot good until</span><input type="text" name="Rabies shot good until"></label>
+<div class="f" role="group" aria-label="Other shots up to date" ><span>Other shots up to date</span><div class="ch"><label><input type="checkbox" name="Other shots up to date" value="DHPP"><i>DHPP</i></label><label><input type="checkbox" name="Other shots up to date" value="Bordetella"><i>Bordetella</i></label><label><input type="checkbox" name="Other shots up to date" value="Cat vaccines (FVRCP)"><i>Cat vaccines (FVRCP)</i></label></div></div>
+<div class="f" role="group" aria-label="Flea and tick protection" ><span>Flea and tick protection</span><div class="ch"><label><input type="radio" name="Flea and tick protection" value="Yes"><i>Yes</i></label><label><input type="radio" name="Flea and tick protection" value="No"><i>No</i></label></div></div>
+<label class="f"><span>Which flea and tick product?</span><input type="text" name="Flea and tick product"></label>
+</fieldset>
+<fieldset ><legend>Medication</legend>
+<div class="f w" role="group" aria-label="Does your pet take medication?" ><span>Does your pet take medication?</span><div class="ch"><label><input type="radio" name="Medication" value="Yes"><i>Yes</i></label><label><input type="radio" name="Medication" value="No"><i>No</i></label></div></div>
+<div class="w sub" data-if="Medication=Yes">
+<label class="f w"><span>For each medicine: name, how much, exact time, how you give it (pill, injection, in food), and where it is</span><textarea name="Medicines"></textarea></label>
+<div class="f w" role="group" aria-label="Must it be at the exact time?" ><span>Must it be at the exact time?</span><div class="ch"><label><input type="radio" name="Exact time for medicine" value="Yes"><i>Yes</i></label><label><input type="radio" name="Exact time for medicine" value="30 minutes is okay"><i>30 minutes is okay</i></label><label><input type="radio" name="Exact time for medicine" value="1 hour or more is okay"><i>1 hour or more is okay</i></label></div></div>
+</div>
+</fieldset>
+<fieldset ><legend>Food</legend>
+<label class="f w"><span>Which food, how much, and what times?</span><textarea name="Food"></textarea></label>
+<label class="f"><span>Treats that are okay</span><input type="text" name="Treats okay"></label>
+<label class="f"><span>Never give</span><input type="text" name="Never give"></label>
+</fieldset>
+<fieldset ><legend>Behavior</legend><p class="note w">Please be open here. A &quot;yes&quot; doesn&#x27;t mean I say no. It helps me keep your pet and everybody else safe.</p>
+<div class="f w" role="group" aria-label="New people" ><span>New people</span><div class="ch"><label><input type="radio" name="With new people" value="Friendly"><i>Friendly</i></label><label><input type="radio" name="With new people" value="Unsure or scared"><i>Unsure or scared</i></label><label><input type="radio" name="With new people" value="Barks, lunges or hisses"><i>Barks, lunges or hisses</i></label><label><input type="radio" name="With new people" value="Don&#x27;t know"><i>Don&#x27;t know</i></label></div></div>
+<div class="f w" role="group" aria-label="Children" ><span>Children</span><div class="ch"><label><input type="radio" name="With children" value="Friendly"><i>Friendly</i></label><label><input type="radio" name="With children" value="Unsure or scared"><i>Unsure or scared</i></label><label><input type="radio" name="With children" value="Barks, lunges or hisses"><i>Barks, lunges or hisses</i></label><label><input type="radio" name="With children" value="Don&#x27;t know"><i>Don&#x27;t know</i></label></div></div>
+<div class="f w" role="group" aria-label="Other dogs on a leash" ><span>Other dogs on a leash</span><div class="ch"><label><input type="radio" name="With other dogs on a leash" value="Friendly"><i>Friendly</i></label><label><input type="radio" name="With other dogs on a leash" value="Unsure or scared"><i>Unsure or scared</i></label><label><input type="radio" name="With other dogs on a leash" value="Barks, lunges or hisses"><i>Barks, lunges or hisses</i></label><label><input type="radio" name="With other dogs on a leash" value="Don&#x27;t know"><i>Don&#x27;t know</i></label></div></div>
+<div class="f w" role="group" aria-label="Cats" ><span>Cats</span><div class="ch"><label><input type="radio" name="With cats" value="Friendly"><i>Friendly</i></label><label><input type="radio" name="With cats" value="Unsure or scared"><i>Unsure or scared</i></label><label><input type="radio" name="With cats" value="Barks, lunges or hisses"><i>Barks, lunges or hisses</i></label><label><input type="radio" name="With cats" value="Don&#x27;t know"><i>Don&#x27;t know</i></label></div></div>
+<div class="f w" role="group" aria-label="Any incidents with people, dogs or other animals? (bites, fights, attacks)" ><span>Any incidents with people, dogs or other animals? (bites, fights, attacks)</span><div class="ch"><label><input type="radio" name="Incidents" value="No"><i>No</i></label><label><input type="radio" name="Incidents" value="Yes"><i>Yes</i></label></div></div>
+<div class="w sub" data-if="Incidents=Yes">
+<label class="f w"><span>When, and what happened?</span><textarea name="Incident details"></textarea></label>
+</div>
+<label class="f w"><span>What spooks or upsets your pet? (trucks, noises, hats, men)</span><input type="text" name="Spooked or upset by"></label>
+<div class="f" role="group" aria-label="Protects toys, food, bed or people?" ><span>Protects toys, food, bed or people?</span><div class="ch"><label><input type="radio" name="Protects things" value="No"><i>No</i></label><label><input type="radio" name="Protects things" value="Yes"><i>Yes</i></label></div></div>
+<label class="f"><span>If yes, what?</span><input type="text" name="Protects what"></label>
+<label class="f"><span>Okay to be alone? How long?</span><input type="text" name="Okay to be alone"></label>
+<div class="f" role="group" aria-label="Tries to run out of the door or escape?" ><span>Tries to run out of the door or escape?</span><div class="ch"><label><input type="radio" name="Tries to escape" value="No"><i>No</i></label><label><input type="radio" name="Tries to escape" value="Yes"><i>Yes</i></label></div></div>
+</fieldset>
+<fieldset data-if="Dog or cat=Dog"><legend>Walks</legend>
+<label class="f w"><span>What does your dog wear: collar, harness, gentle leader or muzzle? If a muzzle, when and why?</span><input type="text" name="Dog wears"></label>
+<div class="f" role="group" aria-label="Comes when called?" ><span>Comes when called?</span><div class="ch"><label><input type="radio" name="Comes when called" value="Always"><i>Always</i></label><label><input type="radio" name="Comes when called" value="Sometimes"><i>Sometimes</i></label><label><input type="radio" name="Comes when called" value="No"><i>No</i></label></div></div>
+<div class="f" role="group" aria-label="Walking off leash" ><span>Walking off leash</span><div class="ch"><label><input type="radio" name="Walking off leash" value="Never"><i>Never</i></label><label><input type="radio" name="Walking off leash" value="Okay where it is allowed"><i>Okay where it is allowed</i></label></div></div>
+<div class="f w" role="group" aria-label="Group walk with other dogs" ><span>Group walk with other dogs</span><div class="ch"><label><input type="radio" name="Group walk with other dogs" value="Yes, please"><i>Yes, please</i></label><label><input type="radio" name="Group walk with other dogs" value="Maybe later"><i>Maybe later</i></label><label><input type="radio" name="Group walk with other dogs" value="No"><i>No</i></label></div></div>
+</fieldset>
+<fieldset data-keep><legend>Vet and emergencies</legend><p class="note w">Please don&#x27;t write your credit card number here. Give it to your vet directly.</p>
+<label class="f"><span>Your vet: clinic and doctor</span><input type="text" name="Vet"></label>
+<label class="f"><span>Phone and address of the vet</span><input type="text" name="Vet phone and address"></label>
+<div class="f w" role="group" aria-label="Is your credit card on file at the vet?" ><span>Is your credit card on file at the vet?</span><div class="ch"><label><input type="radio" name="Credit card on file at the vet" value="Yes"><i>Yes</i></label><label><input type="radio" name="Credit card on file at the vet" value="No, I will call them before my trip"><i>No, I will call them before my trip</i></label></div></div>
+<label class="f"><span>Emergency hospital you prefer</span><input type="text" name="Emergency hospital"></label>
+<label class="f"><span>Pet insurance: company and policy number</span><input type="text" name="Pet insurance"></label>
+<label class="f"><span>If I can&#x27;t reach you, I may approve vet care up to</span><input type="text" name="Vet care approved up to" placeholder="$"></label>
+</fieldset>
+<fieldset ><legend>Updates and photos</legend><p class="note w">I never post your last name, your address or that you are away.</p>
+<div class="f" role="group" aria-label="How often would you like an update?" ><span>How often would you like an update?</span><div class="ch"><label><input type="radio" name="Updates" value="Every visit"><i>Every visit</i></label><label><input type="radio" name="Updates" value="Once a day"><i>Once a day</i></label><label><input type="radio" name="Updates" value="Only if needed"><i>Only if needed</i></label></div></div>
+<div class="f" role="group" aria-label="What kind of update?" ><span>What kind of update?</span><div class="ch"><label><input type="checkbox" name="Kind of update" value="Photo"><i>Photo</i></label><label><input type="checkbox" name="Kind of update" value="Video"><i>Video</i></label><label><input type="checkbox" name="Kind of update" value="Just text"><i>Just text</i></label></div></div>
+<div class="f w" role="group" aria-label="Rita may post photos of my pet on Instagram, Google and her website" ><span>Rita may post photos of my pet on Instagram, Google and her website</span><div class="ch"><label><input type="radio" name="Photos on Instagram Google and website" value="Yes"><i>Yes</i></label><label><input type="radio" name="Photos on Instagram Google and website" value="Yes, but ask me first"><i>Yes, but ask me first</i></label><label><input type="radio" name="Photos on Instagram Google and website" value="No"><i>No</i></label></div></div>
+<label class="f"><span>Pet&#x27;s Instagram, if you want to be tagged</span><input type="text" name="Pet Instagram" placeholder="@"></label>
+</fieldset>
+<fieldset ><legend>Anything else I should know?</legend><p class="note w">Please don&#x27;t write alarm or door codes here. Tell me when we meet.</p>
+<label class="f w"><span>Your message</span><textarea name="Anything else"></textarea></label>
+</fieldset>
+<fieldset ><legend>Sign</legend>
+<label class="ok w"><input type="checkbox" name="Confirmed" value="Everything is true and complete. I will tell Rita if something changes." required><span>Everything I wrote here is true and complete. I will tell Rita if something changes. <b aria-hidden="true">*</b></span></label>
+<label class="f"><span>Type your full name as your signature <b aria-hidden="true">*</b></span><input type="text" name="Signature" required></label>
+<label class="f"><span>Date <b aria-hidden="true">*</b></span><input type="date" name="Date signed" required></label>
+</fieldset>
+<div class="send"><button id="send" type="submit">Send to Rita</button><p id="note" role="status"></p><small>Only I read your answers. Questions? Text me at <a href="sms:+14155068050">(415) 506-8050</a>.</small></div>
+</form>
+<div id="done" tabindex="-1" hidden><h2>Thank you!</h2><p>I got the form for <strong id="dpet"></strong>. I will read it and get back to you soon.</p><p><button id="more" type="button">Add another pet</button></p><p><a href="/">Go to my website</a></p></div>
+</main>
+<script>(function(){
+var f=document.forms.intake,n=document.getElementById('note'),b=document.getElementById('send'),d=document.getElementById('done'),K='ritas-intake',top=document.getElementById('intro');
+function val(k){var x=f.querySelector('[name="'+k+'"]:checked');return x?x.value:''}
+function cond(){f.querySelectorAll('[data-if]').forEach(function(s){var p=s.dataset.if.split('='),on=val(p[0])===p[1];s.hidden=!on;s.querySelectorAll('input,textarea').forEach(function(i){i.disabled=!on})})}
+function today(){var t=new Date(),i=f.elements['Date signed'];if(!i.value)i.value=new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10)}
+function all(){var o={};new FormData(f).forEach(function(v,k){v=(''+v).trim();if(v)o[k]=o[k]?o[k]+', '+v:v});return o}
+function save(){try{var a=[];f.querySelectorAll('input:not([type=hidden]),textarea').forEach(function(i){a.push(i.type==='radio'||i.type==='checkbox'?i.checked:i.value)});localStorage.setItem(K,JSON.stringify(a))}catch(x){}}
+try{var s=JSON.parse(localStorage.getItem(K));if(s){var q=f.querySelectorAll('input:not([type=hidden]),textarea');if(q.length===s.length)q.forEach(function(i,j){if(typeof s[j]==='boolean')i.checked=s[j];else i.value=s[j]})}}catch(x){}
+cond();today();
+f.addEventListener('input',function(){cond();save()});
+f.addEventListener('submit',function(e){e.preventDefault();var o=all();o.subject='Intake form: '+(o.Pet||'').slice(0,40)+', '+(o.name||'').slice(0,60);
+b.disabled=true;n.style.color='#1c6b3a';n.textContent='Sending...';
+fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(o).toString()}).then(function(r){if(!r.ok)throw 0;
+try{localStorage.removeItem(K)}catch(x){}
+document.getElementById('dpet').textContent=o.Pet;n.textContent='';f.hidden=true;top.hidden=true;d.hidden=false;scrollTo(0,0);d.focus()
+}).catch(function(){n.style.color='#a3241c';n.textContent="That didn't work. Your answers are still here. Please try again, or text me at (415) 506-8050."}).then(function(){b.disabled=false})});
+document.getElementById('more').addEventListener('click',function(){
+f.querySelectorAll('fieldset:not([data-keep]) input,fieldset:not([data-keep]) textarea').forEach(function(i){if(i.type==='radio'||i.type==='checkbox')i.checked=false;else i.value=''});
+cond();today();save();d.hidden=true;f.hidden=false;top.hidden=false;var p=f.elements.Pet;p.focus({preventScroll:true});p.closest('fieldset').scrollIntoView()});
+})();</script>
+</body>
+</html>
