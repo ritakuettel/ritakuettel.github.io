@@ -44,6 +44,12 @@ a.btn{color:#fff;background:#16344a}a.btn:hover{color:#16344a;background:#9fdfb3
 @media(max-width:600px){.mainnav{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:0;font-size:14px!important}}
 @media(max-width:760px){.slimnav{display:none}}
 [id]{scroll-margin-top:92px}
+.ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}.ig a{display:block;position:relative;aspect-ratio:1/1;border-radius:clamp(12px,1.6vw,20px);overflow:hidden;background:#e6eef3}.ig img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}.ig i{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:rgba(22,52,74,.8);display:flex;align-items:center;justify-content:center}@media(hover:hover){.ig a:hover img{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.ig img{transition:none}}@media(min-width:900px){.ig:not(.ig3){grid-template-columns:repeat(6,minmax(0,1fr))}}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}@media(min-width:900px){.cgrid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.cleft{display:contents}.cform{order:1}.clist{order:2}.clogo{order:3}@media(min-width:900px){.cleft{display:flex;flex-direction:column;gap:32px}}
+.cform{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;box-sizing:border-box;background:#fff;border-radius:24px;padding:clamp(24px,3vw,38px);font-size:18px}@media(min-width:620px){.cform{grid-template-columns:repeat(2,minmax(0,1fr))}.cform .w{grid-column:1/-1}}
+.cform label{display:block;font-weight:600;color:#16344a}.cform input,.cform select,.cform textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:12px 14px;border:1.5px solid #6f8fa3;border-radius:14px;background:#fff;color:#24313b;font:inherit;font-weight:400}.cform textarea{min-height:104px;resize:vertical}.cform :is(input,select,textarea):focus{outline:3px solid #9fdfb3;outline-offset:1px;border-color:#16344a}
+button.btn{border:0;cursor:pointer;color:#fff;background:#16344a}button.btn:hover{color:#16344a;background:#9fdfb3}button.btn:focus-visible{outline:3px solid #0b5580;outline-offset:3px}button.btn[disabled]{opacity:.6;cursor:default}
 .clk{display:none!important;color:#0b5580}.clk:hover{color:#2e9b5b}
 @media(hover:hover) and (pointer:fine) and (min-width:611px){.tap{display:none!important}.clk{display:inline-block!important}.taprow{display:none}}
 table.r{border-collapse:separate;border-spacing:0;overflow:clip}
@@ -206,7 +212,7 @@ table.r{border-collapse:separate;border-spacing:0;overflow:clip}
 
 <section id="services" style="padding: clamp(56px, 7vw, 96px) var(--side)">
 <h2 style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: #16344a">Services &amp; rates</h2>
-<p style="margin: 0 0 32px; max-width: 40em; font-size: 19px">Cats and dogs are the same price, because they get the same time and attention. My rates reflect the cost of living in San Francisco and let me keep giving your pets reliable care.<br><strong style="display: inline-block; margin-top: 10px">Book directly with me: no app, no booking fees, and you always get me.</strong></p>
+<p style="margin: 0 0 32px; max-width: 40em; font-size: 19px">Cats and dogs are the same price, because they get the same time and attention. San Francisco is expensive, and my rates help me keep doing this work well.<br><strong style="display: inline-block; margin-top: 10px">Book directly with me: no app, no booking fees, and you always get me.</strong></p>
 
 <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(6px, 2.5vw, 32px); margin: 0 0 56px; text-align: center">
 <a class="circ" href="#overnight" style="display: block">
@@ -338,10 +344,10 @@ table.r{border-collapse:separate;border-spacing:0;overflow:clip}
 <img width="1100" height="1467" loading="lazy" decoding="async" src="images/rita-with-brown-and-white-dog.webp" alt="Rita smiling cheek to cheek with a brown and white dog, whose ear covers part of her face" style="flex: 1 1 min(100%, 400px); min-width: 0; width: 100%; height: max(clamp(420px, 78vw, 640px), min(36vw, 900px)); object-fit: cover; object-position: 50% 60%; display: block">
 <div style="flex: 1 1 min(100%, 520px); min-width: 0; box-sizing: border-box; padding: clamp(44px, 6vw, 80px) var(--side) clamp(44px, 6vw, 80px) clamp(20px, 5vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 18px; font-size: 19px">
 <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: #16344a">About me</h2>
-<p style="margin: 0">I grew up in Switzerland in a house full of cats, and I've loved animals ever since.</p>
-<p style="margin: 0">Now I live in San Francisco with two cats of my own, Olive and Rosie, so I know how it feels to hand your fur baby over to someone else. I give every pet the same care and love I give mine.</p>
-<p style="margin: 0">I also have experience with off-leash walks and dog training. And as a Master Certified <a href="https://www.ritarey.com" target="_blank" rel="noopener" style="font-weight: 600">KonMari Consultant</a>, I treat your home with the same care as your pets.</p>
-<p style="margin: 0">Want photos while you're away? Just ask and I'll send them.</p>
+<p style="margin: 0">I grew up in Switzerland with a house full of cats. Now I live in San Francisco with two of my own, Olive and Rosie.</p>
+<p style="margin: 0">I get it if you have a lot of questions before you leave your pet with me. Ask me everything.</p>
+<p style="margin: 0">I also have experience with off-leash walks and some dog training. And I'm a Master Certified <a href="https://www.ritarey.com" target="_blank" rel="noopener" style="font-weight: 600">KonMari Consultant</a>, so your home stays tidy too.</p>
+<p style="margin: 0">Want photos while you're away? I'm happy to send them.</p>
 </div>
 </section>
 
@@ -350,11 +356,27 @@ table.r{border-collapse:separate;border-spacing:0;overflow:clip}
 <div class="meet"><img width="1206" height="1168" loading="lazy" decoding="async" src="images/rita-cat-rosie.webp" alt="Rita's cat Rosie, a gray tabby with green eyes" class="mycat" style="display: block; width: 100%; height: auto; object-fit: cover; object-position: 50% 0%"><span>Meet Rosie</span></div>
 </section>
 
+<section id="instagram" style="padding: clamp(48px, 6vw, 80px) var(--side)">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 26px">
+<h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: #16344a">More on Instagram</h2>
+<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" style="font-weight: 600; font-size: 19px">@ritaspetssf</a>
+</div>
+<div class="ig" id="igfeed">
+<a class="ph" href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" aria-label="Instagram post"></a>
+<a class="ph" href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" aria-label="Instagram post"></a>
+<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="700" height="700" loading="lazy" decoding="async" src="images/rita-with-cat-olive.webp" alt="Rita smiling with her cat Olive on her shoulder"></a>
+<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="700" height="700" loading="lazy" decoding="async" src="images/pet-sitting-two-small-dogs.webp" alt="A small black dog and a brown and white dog sitting on a couch"></a>
+<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="700" height="700" loading="lazy" decoding="async" src="images/cats-rosie-and-olive.webp" alt="Rita's cats Rosie and Olive together on the bed"></a>
+<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="700" height="700" loading="lazy" decoding="async" src="images/overnight-dog-sitting-brown-dog.webp" alt="An older brown dog resting in its bed"></a>
+</div>
+</section>
+
 <section id="contact" style="background: #fff0b0; padding: clamp(56px, 7vw, 96px) var(--side)">
-<h2 style="margin: 0 0 14px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: #16344a">Tell me about your pet</h2>
-<p style="margin: 0 0 32px; font-size: 19px; max-width: 32em">Cuddler, zoomer or professional napper? Send me their name, your dates and your neighborhood. I can't wait to meet them!</p>
-<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 32px">
-<div class="clist" style="flex: 1 1 280px; box-sizing: border-box; background: #ffffff; border-radius: 24px; padding: 26px clamp(22px, 3vw, 38px); font-size: 19px; font-weight: 600; line-height: 1.4">
+<h2 style="margin: 0 0 14px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 3.6vw, 46px); line-height: 1.12; letter-spacing: -0.02em; color: #16344a">Contact me</h2>
+<p style="margin: 0 0 32px; font-size: 19px; max-width: 32em">Tell me about your pet: cuddler, zoomer or professional napper? Fill out the form or text me. I can't wait to meet them!</p>
+<div class="cgrid">
+<div class="cleft">
+<div class="clist" style="box-sizing: border-box; background: #ffffff; border-radius: 24px; padding: 26px clamp(22px, 3vw, 38px); font-size: 19px; font-weight: 600; line-height: 1.4">
 <div class="taprow"><a class="btn tap" href="sms:+14155068050" style="display: inline-block; padding: 15px 22px; border-radius: 999px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 17px"><span style="display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 3.500h14a2.500 2.500 0 0 1 2.500 2.500v8a2.500 2.500 0 0 1-2.500 2.500h-7L7 21v-4.500H5A2.500 2.500 0 0 1 2.500 14V6A2.500 2.500 0 0 1 5 3.500z"></path><path d="M8 10h.01M12 10h.01M16 10h.01" stroke-width="2.600"></path></svg><span>Text me</span></span></a><a class="tap" href="tel:+14155068050" style="padding: 10px 0"><span>(415) 506-8050</span></a></div>
 <button type="button" class="clk" id="copyphone" aria-label="Copy my phone number, (415) 506-8050" title="Click to copy" style="margin: 0; padding: 8px 0; border: 0; background: none; font: inherit; font-weight: 700; text-align: left; cursor: pointer"><span style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 3.500h14a2.500 2.500 0 0 1 2.500 2.500v8a2.500 2.500 0 0 1-2.500 2.500h-7L7 21v-4.500H5A2.500 2.500 0 0 1 2.500 14V6A2.500 2.500 0 0 1 5 3.500z"></path><path d="M8 10h.01M12 10h.01M16 10h.01" stroke-width="2.600"></path></svg><span>(415) 506-8050</span><span id="copynote" role="status" style="font-size: 16px; font-weight: 600; color: #1c6b3a"></span></span></button>
 <a href="mailto:ritaspetssf@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="2" y="4" width="20" height="16" rx="3"></rect><path d="M3 7l9 6 9-6"></path></svg><span>ritaspetssf@gmail.com</span></a>
@@ -363,7 +385,20 @@ table.r{border-collapse:separate;border-spacing:0;overflow:clip}
             <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg><span>@ritaspetssf</span></a>
 <a href="https://search.google.com/local/reviews?placeid=ChIJU8QViCwuL20RX9GaeJQS3PM" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 0"><span style="flex: none; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center"><img width="96" height="98" src="images/google-logo.webp" alt="" style="display: block; height: 24px; width: auto"></span><span>Google reviews</span></a>
 </div>
-<div style="flex: 1.2 1 225px; display: flex; align-items: center; justify-content: center"><img width="640" height="640" src="images/ritas-pets-sf-round-logo.webp" alt="Round Rita's Pets SF logo with the words I left my heart with your pet" style="display: block; width: clamp(220px, 22.5vw, 290px); height: auto; aspect-ratio: 1 / 1"></div>
+<div class="clogo" style="flex: 1; display: flex; align-items: center; justify-content: center"><img width="640" height="640" src="images/ritas-pets-sf-round-logo.webp" alt="Round Rita's Pets SF logo with the words I left my heart with your pet" style="display: block; width: clamp(220px, 22.5vw, 290px); height: auto; aspect-ratio: 1 / 1"></div>
+</div>
+<form class="cform" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="website-url">
+<input type="hidden" name="form-name" value="contact"><input type="hidden" name="subject" value="New message from ritaspetssf.com">
+<p hidden><label>Leave this empty <input name="website-url" tabindex="-1" autocomplete="off"></label></p>
+<label>Your name<input type="text" name="name" autocomplete="name" required></label>
+<label>Phone or email<input type="text" name="phone-or-email" required></label>
+<label>Your pet<input type="text" name="pet" placeholder="Name, cat or dog"></label>
+<label>What do you need?<select name="service"><option value="">Please choose</option><option>Overnights</option><option>Drop-in visits</option><option>Private dog walks</option><option>Group dog walks</option><option>I'm not sure yet</option></select></label>
+<label>Dates<input type="text" name="dates" placeholder="For example: Jan 8 to 12"></label>
+<label>Your neighborhood<input type="text" name="neighborhood" placeholder="For example: NOPA"></label>
+<label class="w">Anything else?<textarea name="message" placeholder="Meds, habits, questions"></textarea></label>
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px"><button type="submit" class="btn" style="padding: 15px 30px; border-radius: 999px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 17px">Send</button><span id="formnote" role="status" style="font-weight: 600; color: #1c6b3a"></span></div>
+</form>
 </div>
 </section>
 
@@ -383,6 +418,37 @@ var num='(415) 506-8050',ok=false;
 try{await navigator.clipboard.writeText(num);ok=true;}catch(e){
 try{var t=document.createElement('textarea');t.value=num;t.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove();}catch(e2){}}
 if(!ok)return;note.textContent='Copied!';clearTimeout(timer);timer=setTimeout(function(){note.textContent='';},1800);});
+})();
+(function(){
+var sec=document.getElementById('instagram'),box=document.getElementById('igfeed'),U='https://feeds.behold.so/9ifoHX2gRDLurH0wMk0k',K='rps-ig2',
+// older posts that may be shown; new posts show by themselves
+OK=['Dg5d9DutbHz','DgNzJKphvnH'];
+var own=[].slice.call(box.querySelectorAll('a:not(.ph)'));
+function three(){box.className='ig ig3';box.textContent='';own.slice(0,3).forEach(function(a){box.appendChild(a)})}
+if(!window.fetch||!window.IntersectionObserver){three();return}
+function draw(posts){
+posts=posts.filter(function(p){return p&&p.sizes&&p.sizes.medium&&(p.timestamp>='2026-12-24T01:00'||OK.indexOf((p.permalink||'').split('/')[4])>-1)&&/^https:\/\/www\.instagram\.com\//.test(p.permalink)}).slice(0,6);
+if(posts.length+own.length<6){three();return}
+box.textContent='';
+posts.forEach(function(p){
+var a=document.createElement('a'),i=document.createElement('img'),c=(p.prunedCaption||p.caption||'').split('\n')[0].slice(0,100);
+a.href=p.permalink;a.target='_blank';a.rel='noopener';
+i.src=p.sizes.medium.mediaUrl;i.alt=(p.mediaType==='VIDEO'?'Instagram video':'Instagram post')+(c?': '+c:' by Rita\'s Pets SF');i.loading='lazy';i.decoding='async';
+a.appendChild(i);
+if(p.mediaType==='VIDEO'){var t=document.createElement('i');t.setAttribute('aria-hidden','true');t.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M7 4l13 8-13 8z"/></svg>';a.appendChild(t)}
+box.appendChild(a)});
+own.slice(0,6-posts.length).forEach(function(a){box.appendChild(a)})}
+var o=new IntersectionObserver(function(e){
+if(!e.some(function(x){return x.isIntersecting}))return;o.disconnect();
+try{var s=JSON.parse(sessionStorage.getItem(K));if(s&&Date.now()-s.t<36e5){draw(s.p);return}}catch(x){}
+fetch(U).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){draw(d.posts||[]);try{sessionStorage.setItem(K,JSON.stringify({t:Date.now(),p:d.posts}))}catch(x){}}).catch(three)
+},{rootMargin:'900px'});o.observe(sec);
+})();
+(function(){
+var f=document.forms.contact,n=document.getElementById('formnote'),b=f.querySelector('button');
+f.addEventListener('submit',function(e){
+e.preventDefault();b.disabled=true;n.style.color='#1c6b3a';n.textContent='Sending...';
+fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){if(!r.ok)throw 0;f.reset();n.textContent='Thank you! I got your message and will get back to you soon.'}).catch(function(){n.style.color='#a3241c';n.textContent="That didn't work. Please text me at (415) 506-8050."}).then(function(){b.disabled=false})});
 })();
 </script>
 </body>
