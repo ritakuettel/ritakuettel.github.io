@@ -448,7 +448,7 @@ fetch(U).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){dr
 (function(){
 var f=document.forms.contact,n=document.getElementById('formnote'),b=f.querySelector('button');
 f.addEventListener('submit',function(e){
-e.preventDefault();b.disabled=true;n.style.color='#1c6b3a';n.textContent='Sending...';
+e.preventDefault();f.elements.subject.value='New message from '+f.elements.name.value.trim().slice(0,60)+' (ritaspetssf.com)';b.disabled=true;n.style.color='#1c6b3a';n.textContent='Sending...';
 fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){if(!r.ok)throw 0;f.reset();n.textContent='Thank you! I got your message and will get back to you soon.'}).catch(function(){n.style.color='#a3241c';n.textContent="That didn't work. Please text me at (415) 506-8050."}).then(function(){b.disabled=false})});
 })();
 </script>
