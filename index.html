@@ -44,7 +44,7 @@ a.btn{color:#fff;background:#16344a}a.btn:hover{color:#16344a;background:#9fdfb3
 @media(max-width:600px){.mainnav{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:0;font-size:14px!important}}
 @media(max-width:760px){.slimnav{display:none}}
 [id]{scroll-margin-top:92px}
-.ig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}.ig a:not([hidden]){display:block}.ig a[hidden]{display:none}.ig a{position:relative;aspect-ratio:4/5;border-radius:clamp(12px,1.6vw,20px);overflow:hidden;background:#e6eef3}.ig img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}.ig i{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:rgba(22,52,74,.8);display:flex;align-items:center;justify-content:center}@media(hover:hover){.ig a:hover img{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.ig img{transition:none}}@media(min-width:760px){.ig{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ig a:not([hidden]){display:block}.ig a[hidden]{display:none}.ig a{position:relative;aspect-ratio:3/4;overflow:hidden;background:#e6eef3}.ig img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}.ig i{position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:rgba(22,52,74,.8);display:flex;align-items:center;justify-content:center}@media(hover:hover){.ig a:hover img{transform:scale(1.05)}}@media(prefers-reduced-motion:reduce){.ig img{transition:none}}@media(min-width:760px){.ig{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .cgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}@media(min-width:900px){.cgrid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
 .cleft{display:contents}.cform{order:1}.clist{order:2}.clogo{order:3}@media(min-width:900px){.cleft{display:flex;flex-direction:column;gap:32px}}
 .cform{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;box-sizing:border-box;background:#fff;border-radius:24px;padding:clamp(24px,3vw,38px);font-size:18px}@media(min-width:620px){.cform{grid-template-columns:repeat(2,minmax(0,1fr))}.cform .w{grid-column:1/-1}}
@@ -364,8 +364,10 @@ table.r{border-collapse:separate;border-spacing:0;overflow:clip}
 <div class="ig" id="igfeed">
 <a class="ph" href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" aria-label="Instagram post"></a>
 <a class="ph" href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" aria-label="Instagram post"></a>
-<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="800" height="1000" loading="lazy" decoding="async" src="images/rita-with-cat-olive.webp" alt="Rita smiling with her cat Olive on her shoulder"></a>
-<a href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="800" height="1000" loading="lazy" decoding="async" src="images/cat-rosie-in-her-tunnel.webp" alt="Rita's gray cat Rosie looking out of her round felt cat cave"></a>
+<a class="ph" href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" aria-label="Instagram post"></a>
+<a class="ph" href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener" aria-label="Instagram post"></a>
+<a hidden href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="800" height="1000" loading="lazy" decoding="async" src="images/rita-with-cat-olive.webp" alt="Rita smiling with her cat Olive on her shoulder"></a>
+<a hidden href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="800" height="1000" loading="lazy" decoding="async" src="images/cat-rosie-in-her-tunnel.webp" alt="Rita's gray cat Rosie looking out of her round felt cat cave"></a>
 <a hidden href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="800" height="1000" loading="lazy" decoding="async" src="images/cats-rosie-and-olive.webp" alt="Rita's cats Rosie and Olive together on the bed"></a>
 <a hidden href="https://www.instagram.com/ritaspetssf/" target="_blank" rel="noopener"><img width="800" height="1000" loading="lazy" decoding="async" src="images/overnight-dog-sitting-brown-dog.webp" alt="An older brown dog resting in its bed"></a>
 </div>
@@ -421,15 +423,14 @@ try{var t=document.createElement('textarea');t.value=num;t.style.cssText='positi
 if(!ok)return;note.textContent='Copied!';clearTimeout(timer);timer=setTimeout(function(){note.textContent='';},1800);});
 })();
 (function(){
-var sec=document.getElementById('instagram'),box=document.getElementById('igfeed'),U='https://feeds.behold.so/9ifoHX2gRDLurH0wMk0k',K='rps-ig2',
-// older posts that may be shown; new posts show by themselves
-OK=['Dg5d9DutbHz','DgNzJKphvnH'];
+var sec=document.getElementById('instagram'),box=document.getElementById('igfeed'),U='https://feeds.behold.so/9ifoHX2gRDLurH0wMk0k',K='rps-ig2';
+// the 4 newest posts; own photos only fill in if the feed has fewer or doesn't load
 var own=[].slice.call(box.querySelectorAll('a:not(.ph)'));
 function add(n){own.slice(0,n).forEach(function(a){a.hidden=false;box.appendChild(a)})}
 function three(){box.textContent='';add(4)}
 if(!window.fetch||!window.IntersectionObserver){three();return}
 function draw(posts){
-posts=posts.filter(function(p){return p&&p.sizes&&p.sizes.medium&&(p.timestamp>='2026-12-24T01:00'||OK.indexOf((p.permalink||'').split('/')[4])>-1)&&/^https:\/\/www\.instagram\.com\//.test(p.permalink)}).slice(0,4);
+posts=posts.filter(function(p){return p&&p.sizes&&p.sizes.medium&&/^https:\/\/www\.instagram\.com\//.test(p.permalink)}).slice(0,4);
 box.textContent='';
 posts.forEach(function(p){
 var a=document.createElement('a'),i=document.createElement('img'),c=(p.prunedCaption||p.caption||'').split('\n')[0].slice(0,100);
